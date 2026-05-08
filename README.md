@@ -1,16 +1,16 @@
 # Timon Polley
 
-Independent software developer based in Germany, focused on production-ready Flutter/Firebase applications, AI-assisted development workflows, and automation systems that move projects from idea to release.
+Software developer based in Germany, focused on polished Flutter applications with Firebase backends and production-ready mobile experiences.
 
-I build practical software with an emphasis on clean architecture, reliable testing, security-aware backend design, polished user experience, and maintainable delivery pipelines.
+I build apps with clear architecture, reliable state management, localized interfaces, thoughtful UI systems, and backend behavior that is designed for real users rather than demos.
 
-## What I Build
+## Focus
 
-- Cross-platform Flutter apps for mobile, web, and desktop.
-- Firebase-backed products with Authentication, Firestore, Cloud Functions, App Check, Messaging, Analytics, and Crashlytics.
-- Production automation tooling for planning, implementation, testing, release preparation, and operational checklists.
-- AI-assisted developer workflows using Codex, Gemini CLI, Claude Code, custom skills, and reusable automation scripts.
-- App store readiness assets, privacy/legal document portals, release checklists, and production validation systems.
+- Cross-platform Flutter applications for Android, iOS, web, and desktop.
+- Firebase-backed products using Authentication, Firestore, Cloud Functions, App Check, Messaging, Analytics, and Crashlytics.
+- Mobile app architecture with testable services, repositories, controllers, and shared UI components.
+- Production-ready user flows including onboarding, authentication, notifications, monetization, settings, and account/legal surfaces.
+- App store preparation, localization, compliance documents, and release readiness.
 
 ## Core Stack
 
@@ -18,78 +18,53 @@ I build practical software with an emphasis on clean architecture, reliable test
 Flutter / Dart
 Firebase / Firestore / Cloud Functions
 TypeScript / Node.js
-Python automation
-GitHub Actions / Codemagic
+Riverpod / Provider
+Isar / local persistence
 RevenueCat / AdMob
-AI coding agents and workflow tooling
+GitHub Actions / Codemagic
 ```
 
-## Selected Projects
+## Projects
 
 ### NeonRoutine
 
-Cyberpunk-style habit tracker with local-first persistence, Riverpod state management, Isar storage, gamified progression, streaks, factions, analytics, notifications, premium features, rewarded ads, and a distinctive HUD-inspired design system.
+Cyberpunk-style habit and routine tracker with local-first persistence, gamified progression, streaks, factions, analytics, notifications, premium features, rewarded ads, and a custom HUD-inspired design system.
 
-Focus areas:
+Key areas:
 
-- Flutter architecture and polished UI systems.
-- Local persistence and repository abstractions.
-- RevenueCat and AdMob integration.
+- Flutter feature architecture.
+- Riverpod state management.
+- Isar local persistence.
 - Multilingual localization.
-- Extensive feature-level test coverage.
+- RevenueCat and AdMob integration.
+- Custom visual system with neon panels, overlays, counters, and animated feedback.
 
 ### Kalvenda
 
-Group activity and event management application built with Flutter and Firebase. It includes groups, roles, events, recurring schedules, invitations, alerts, notifications, moderation, UGC safety, premium infrastructure, and Cloud Functions-backed business logic.
+Group activity and event management application built with Flutter and Firebase. It includes group roles, event scheduling, recurring activities, invitations, alerts, notifications, moderation, premium infrastructure, and Cloud Functions-backed business logic.
 
-Focus areas:
+Key areas:
 
-- Firebase Auth, Firestore, Functions, App Check, Messaging, Analytics, and Crashlytics.
-- Role-based authorization across client, Cloud Functions, and Firestore Rules.
+- Firebase Auth, Firestore, Cloud Functions, App Check, Messaging, Analytics, and Crashlytics.
+- Role-based permissions across client code, Cloud Functions, and Firestore Rules.
 - Event, invitation, notification, and moderation workflows.
-- Production setup and compliance-oriented release preparation.
-
-### prod-agent
-
-Private automation tool that ties together research, implementation planning, autonomous feature work, multi-environment testing, production-task execution, approvals, and encrypted secrets synchronization.
-
-Focus areas:
-
-- Python CLI architecture.
-- Dynamic test matrix generation.
-- Encrypted cross-machine secret bundle import/export.
-- Safety gates for cost, legal, destructive, irreversible, and production-data actions.
-- Compatibility wrappers for older automation scripts.
+- German and English localization.
+- Production setup for app store and backend readiness.
 
 ### App Legal Portal
 
-Public GitHub Pages site for app legal documents and store-required URLs, including privacy policies, terms, accessibility statements, legal notices, app ads declarations, child-safety standards, and account-deletion instructions.
+Public GitHub Pages site for app legal documents and store-required URLs, including privacy policies, terms, accessibility statements, legal notices, child-safety standards, account-deletion instructions, and app ads declarations.
 
-## How I Work
+## Development Principles
 
-I prefer systems that are explicit, testable, and production-aware:
+- User-facing text should be localized.
+- Backend data must be validated server-side.
+- Shared logic should be centralized instead of duplicated.
+- UI should feel consistent, intentional, and appropriate for the app domain.
+- Features should include useful tests and developer verification paths.
+- Production configuration, app store metadata, and legal documents are part of the product, not afterthoughts.
 
-- Clear feature boundaries and shared abstractions.
-- Server-side validation for backend data.
-- Localized user-facing strings.
-- Practical test coverage focused on core behavior.
-- Debug hooks and developer entrypoints for complex features.
-- Release and production tasks tracked separately from feature implementation.
-- Secrets kept outside source control and moved through encrypted workflows.
+## Links
 
-## Available For
-
-- Flutter app development.
-- Firebase backend implementation and hardening.
-- App architecture review and refactoring.
-- Production readiness audits.
-- Test strategy and automation.
-- AI-assisted development workflow setup.
-- Internal tools and automation scripts.
-
-## Contact
-
-- Website and legal documents: [timonply.com](https://timonply.com)
+- Website and app documents: [timonply.com](https://timonply.com)
 - GitHub: [@timon-ply](https://github.com/timon-ply)
-
-For project work, include the product goal, target platforms, backend requirements, deadline, and current repository state when reaching out.
